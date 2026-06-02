@@ -1,4 +1,3 @@
-cat > /Users/rashmithareddy/Desktop/revsight-finance-analytics/README.md << 'EOF'
 # 💳 RevSight — Personal Finance Analytics Dashboard
 
 A end-to-end personal finance analytics project built with Python, SQL, and Streamlit — analysing 10,000 real-scale transactions to uncover spending patterns, detect anomalies, and visualise financial health.
